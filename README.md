@@ -1,11 +1,12 @@
 # sonarqube-report-creator
 
-Export SonarQube / SonarCloud issues to a Markdown report. No Excel, no heavy dependencies — just [`uv`](https://docs.astral.sh/uv/) and a single script.
+Export SonarQube / SonarCloud issues to a Markdown report.
 
 ## Requirements
 
 - [uv](https://docs.astral.sh/uv/getting-started/installation/) — `curl -LsSf https://astral.sh/uv/install.sh | sh`
 - A SonarQube or SonarCloud **User token** (see below)
+- A SonarQube or SonarCloud **Project key** (see below)
 
 ## Quickstart
 
